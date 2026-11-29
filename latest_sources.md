@@ -1,9 +1,9 @@
 # 晨間讀書快訊來源
-日期：2026-11-28（America/New_York）
+日期：2026-11-29（America/New_York）
 
-- Jia, R.; Bradshaw, R. T.; et al. **Integrating Hydrogen Deuterium Exchange–Mass Spectrometry with Molecular Simulations Enables Quantification of the Conformational Populations of the Sugar Transporter XylE**（2023）。Journal of the American Chemical Society 145(14), 7768–7779。
-- [期刊原始研究全文](https://doi.org/10.1021/jacs.2c06148)
+- Smith, J. S.; Isayev, O.; Roitberg, A. E. **ANI-1: an extensible neural network potential with DFT accuracy at force field computational cost**（2017）。Chemical Science 8, 3192–3203。
+- [期刊原始論文](https://doi.org/10.1039/C6SC05720A) · [公開全文 PDF](https://pubs.rsc.org/en/content/articlepdf/2017/sc/c6sc05720a)
 
 ## 核實範圍與限制
-- 圖 1 與圖 2B–C：研究以肽段的氘攝取量約束分子模擬構形的權重，從調整後的模型估計向內與向外開放的構形比例。兩種受測的脂質奈米盤條件下，調整後的比例相近。
-- 比例不是質譜直接讀出的數值，會受模擬取樣、交換預測模型及肽段覆蓋範圍限制。結果不排除脂質有較細微的影響，也不推廣到其他膜蛋白或脂質條件。
+- 研究用最多含八個重原子的有機分子構形訓練模型，並測試含十個重原子的分子。只計入離各分子最低能量不超過每莫耳三十大卡的構形時，相對能量對參考密度泛函計算的均方根誤差約為每莫耳零點六大卡。「接近」指這個能量篩選範圍，不是幾何距離。
+- 這是特定測試分子與參考計算的比較，不是實驗精度，也不能據此推定其他元素、高能構形或反應能障具有相同準確度。
