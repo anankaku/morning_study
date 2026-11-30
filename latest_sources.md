@@ -1,9 +1,9 @@
 # 晨間讀書快訊來源
-日期：2026-11-29（America/New_York）
+日期：2026-11-30（America/New_York）
 
-- Smith, J. S.; Isayev, O.; Roitberg, A. E. **ANI-1: an extensible neural network potential with DFT accuracy at force field computational cost**（2017）。Chemical Science 8, 3192–3203。
-- [期刊原始論文](https://doi.org/10.1039/C6SC05720A) · [公開全文 PDF](https://pubs.rsc.org/en/content/articlepdf/2017/sc/c6sc05720a)
+- Schmerwitz, Y. L. A.; Ásgeirsson, V.; Jónsson, H. **Improved Initialization of Optimal Path Calculations Using Sequential Traversal over the Image-Dependent Pair Potential Surface**（2024 年期刊卷期；2023 年 12 月先行出版）。Journal of Chemical Theory and Computation 20(1), 155–163。
+- [期刊 DOI](https://doi.org/10.1021/acs.jctc.3c01111) · [作者公開全文](https://arxiv.org/html/2310.04531)
 
 ## 核實範圍與限制
-- 研究用最多含八個重原子的有機分子構形訓練模型，並測試含十個重原子的分子。只計入離各分子最低能量不超過每莫耳三十大卡的構形時，相對能量對參考密度泛函計算的均方根誤差約為每莫耳零點六大卡。「接近」指這個能量篩選範圍，不是幾何距離。
-- 這是特定測試分子與參考計算的比較，不是實驗精度，也不能據此推定其他元素、高能構形或反應能障具有相同準確度。
+- 結果第 3.0.2 節、圖 4：比較直角座標線性插值後最佳化的初始路徑與逐步加入中間構形的方法。配體旋轉算例中，前者的高能中間構形出現非預期斷鍵，後者的中間構形保留鍵結，並作為後續爬升影像彈性帶計算的起點。
+- 這裡比較的是初始路徑的幾何品質，不是實驗量測。較合理的初始路徑不等於已找到全域最低能量路徑，也不直接給出速率。
