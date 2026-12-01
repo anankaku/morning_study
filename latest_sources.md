@@ -1,9 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-11-30（America/New_York）
+日期：2026-12-01（America/New_York）
 
-- Schmerwitz, Y. L. A.; Ásgeirsson, V.; Jónsson, H. **Improved Initialization of Optimal Path Calculations Using Sequential Traversal over the Image-Dependent Pair Potential Surface**（2024 年期刊卷期；2023 年 12 月先行出版）。Journal of Chemical Theory and Computation 20(1), 155–163。
-- [期刊 DOI](https://doi.org/10.1021/acs.jctc.3c01111) · [作者公開全文](https://arxiv.org/html/2310.04531)
+- Sierra, A.; Chiriyankandath, P. B.; Kranbuhl, T.; Brini, E. **Predicting the Effect of Amino Acid Mutations on Protein Stability Using MELD-Accelerated Molecular Dynamics Simulations**. Journal of Chemical Theory and Computation，2026 年 11 月 26 日線上發表。[ACS 原文](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01527/5477059/Predicting-the-Effect-of-Amino-Acid-Mutations-on)
 
 ## 核實範圍與限制
-- 結果第 3.0.2 節、圖 4：比較直角座標線性插值後最佳化的初始路徑與逐步加入中間構形的方法。配體旋轉算例中，前者的高能中間構形出現非預期斷鍵，後者的中間構形保留鍵結，並作為後續爬升影像彈性帶計算的起點。
-- 這裡比較的是初始路徑的幾何品質，不是實驗量測。較合理的初始路徑不等於已找到全域最低能量路徑，也不直接給出速率。
+- 摘要與結論：研究以野生型及單點突變蛋白折疊狀態的相對機率估算折疊自由能變化，並用七種小蛋白的 35 個單點突變與實驗對照。
+- 結果與表 2：此測試集中，較短的蛋白整體表現較佳。整體平均絕對誤差為 1.00 kcal/mol，Pearson 相關係數為 0.57。樣本僅涵蓋小蛋白，不能外推為對大型蛋白也有同等準確度。
