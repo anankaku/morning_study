@@ -1,8 +1,9 @@
 # 晨間讀書快訊來源
-日期：2026-12-01（America/New_York）
+日期：2026-12-02（America/New_York）
 
-- Sierra, A.; Chiriyankandath, P. B.; Kranbuhl, T.; Brini, E. **Predicting the Effect of Amino Acid Mutations on Protein Stability Using MELD-Accelerated Molecular Dynamics Simulations**. Journal of Chemical Theory and Computation，2026 年 11 月 26 日線上發表。[ACS 原文](https://pubs.acs.org/jctcce/article/doi/10.1021/acs.jctc.6c01527/5477059/Predicting-the-Effect-of-Amino-Acid-Mutations-on)
+- Wander et al., **CatTSunami: Accelerating Transition State Energy Calculations with Pre-trained Graph Neural Networks**，2024 年預印本。[原文／表 3、5](https://arxiv.org/html/2405.02078#S6.SS6)
 
 ## 核實範圍與限制
-- 摘要與結論：研究以野生型及單點突變蛋白折疊狀態的相對機率估算折疊自由能變化，並用七種小蛋白的 35 個單點突變與實驗對照。
-- 結果與表 2：此測試集中，較短的蛋白整體表現較佳。整體平均絕對誤差為 1.00 kcal/mol，Pearson 相關係數為 0.57。樣本僅涵蓋小蛋白，不能外推為對大型蛋白也有同等準確度。
+- 同一個 31M Equiformer v2、同一類表面轉移反應、以所有評估案例為分母。採 0.1 eV 判準時，純 ML 為 44.2%，ML 搭配反應物、產物與過渡態各一次 DFT 單點計算為 56.9%。
+- 此指標比較的是相對於 DFT 的活化能，且成功規則有接受較低能障的條件。這不是實驗速率測量，也不是對稱的速率誤差界限。
+- 回想題答案：固定溫度及 Arrhenius 前因子時，活化能估得過高會使估算速率偏低。
