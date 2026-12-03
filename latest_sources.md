@@ -1,9 +1,9 @@
 # 晨間讀書快訊來源
-日期：2026-12-02（America/New_York）
+日期：2026-12-03（America/New_York）
 
-- Wander et al., **CatTSunami: Accelerating Transition State Energy Calculations with Pre-trained Graph Neural Networks**，2024 年預印本。[原文／表 3、5](https://arxiv.org/html/2405.02078#S6.SS6)
+- Alexandru Niculescu-Mizil and Rich Caruana, **Predicting Good Probabilities with Supervised Learning**, ICML 2005。[會議原文](https://icml.cc/Conferences/2005/proceedings/papers/079_GoodProbabilities_NiculescuMizilCaruana.pdf)
 
 ## 核實範圍與限制
-- 同一個 31M Equiformer v2、同一類表面轉移反應、以所有評估案例為分母。採 0.1 eV 判準時，純 ML 為 44.2%，ML 搭配反應物、產物與過渡態各一次 DFT 單點計算為 56.9%。
-- 此指標比較的是相對於 DFT 的活化能，且成功規則有接受較低能障的條件。這不是實驗速率測量，也不是對稱的速率誤差界限。
-- 回想題答案：固定溫度及 Arrhenius 前因子時，活化能估得過高會使估算速率偏低。
+- 論文比較八個分類問題。校準前後表現較好的模型並不完全相同；這是當時資料集與評估方法下的比較，不是通用排名。
+- 第 2.1 節說明以獨立校準資料或樣本外預測擬合校準器。分類排序與機率校準回答的是不同問題。
+- 回想題答案：這組假設性案例的預測機率為 80%，觀察頻率為 60%，所以模型對這一組報得太高。單一小樣本的差距不足以證明模型整體失準。
