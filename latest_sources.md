@@ -1,8 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-12-09（America/New_York）
+日期：2026-12-10（America/New_York）
 
-- Robert Tibshirani, **Regression Shrinkage and Selection Via the Lasso**, 1996, *Journal of the Royal Statistical Society: Series B* 58(1), 267–288。[原始論文](https://doi.org/10.1111/j.2517-6161.1996.tb02080.x)
+- Johannes Kästner and Walter Thiel, **Bridging the gap between thermodynamic integration and umbrella sampling provides a novel analysis method: “Umbrella integration”**, 2005, *The Journal of Chemical Physics* 123, 144104。[原始論文](https://doi.org/10.1063/1.2052648)；[作者實驗室的原理解說](https://www.itheoc.uni-stuttgart.de/research/kaestner/research/umbrella_integration/)。
 
 ## 核實範圍與限制
-- 原文以係數絕對值總和為限制，最小化殘差平方和。部分係數可以恰為零，但並非每次擬合都有零係數；選出的特徵也不是因果結論。
-- 回想題：係數為零的特徵不直接影響這個線性模型的預測。若多個特徵提供相近資訊，未被選中不等於沒有預測價值。
+- 傘形積分利用各取樣窗估計沿反應座標的自由能導數，合併後積分以取得相對自由能。論文用一個解析例子及一個分子系統示範，並報告比加權直方圖法低的統計誤差；不是所有系統的精度保證。
+- 回想題：不能。偏置會改變觀察到的頻率；未經校正的樣本比例不能直接當成原系統的平衡比例。山路是比喻，不是論文的測試系統。
