@@ -1,8 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-12-11（America/New_York）
+日期：2026-12-12（America/New_York）
 
-- J. C. Lorquet, **Crossing the dividing surface of transition state theory. III. Once and only once. Selecting reactive trajectories**, 2015, *The Journal of Chemical Physics* 143, 104314。[原始論文](https://doi.org/10.1063/1.4930273)；[作者摘要](https://pubmed.ncbi.nlm.nih.gov/26374042/)。
+- M. Stone, **Cross-Validatory Choice and Assessment of Statistical Predictions** (1974), *Journal of the Royal Statistical Society: Series B*, 36(2), 111–133。[期刊頁](https://doi.org/10.1111/j.2517-6161.1974.tb00994.x)；[原文第 114–115 頁](https://sites.stat.washington.edu/courses/stat527/s14/readings/Stone1974.pdf#page=5)。
 
 ## 核實範圍與限制
-- 研究推導了鞍點附近可用於辨認無回穿反應軌跡的條件，並用三維原子與雙原子分子交互作用模型示範；不是所有反應都有相同條件。
-- 回想題：這次向前跨越本身不代表完成反應。基本過渡態理論的無回穿近似若不成立，直接用向前通量估計生成速率可能偏高。
+- 原文第 2 節示範兩層留一法：每次先排除一筆當外層評估資料，只在其餘資料裡再用交叉驗證挑設定，最後對外層保留資料評分。
+- 回想題：用於挑設定的分數不宜直接當成獨立評估。練習題是比喻；兩層切分也不保證能代表不同來源或不同時間的資料。
