@@ -1,8 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-12-12（America/New_York）
+日期：2026-12-13（America/New_York）
 
-- M. Stone, **Cross-Validatory Choice and Assessment of Statistical Predictions** (1974), *Journal of the Royal Statistical Society: Series B*, 36(2), 111–133。[期刊頁](https://doi.org/10.1111/j.2517-6161.1974.tb00994.x)；[原文第 114–115 頁](https://sites.stat.washington.edu/courses/stat527/s14/readings/Stone1974.pdf#page=5)。
+- A. E. Hoerl and R. W. Kennard, **Ridge Regression: Biased Estimation for Nonorthogonal Problems** (1970), *Technometrics*, 12(1), 55–67。[期刊頁](https://doi.org/10.1080/00401706.1970.10488634)；[原始論文](https://www.stat.cmu.edu/technometrics/70-79/VOL-12-01/v1201055.pdf)。
 
 ## 核實範圍與限制
-- 原文第 2 節示範兩層留一法：每次先排除一筆當外層評估資料，只在其餘資料裡再用交叉驗證挑設定，最後對外層保留資料評分。
-- 回想題：用於挑設定的分數不宜直接當成獨立評估。練習題是比喻；兩層切分也不保證能代表不同來源或不同時間的資料。
+- 作者在最小平方法的特徵交叉乘積矩陣對角線加入正值。這相當於對係數大小加上平方懲罰，用偏差換取較低的變異；適當強度可降低係數估計的均方誤差，不保證每種強度或每份測試資料的預測都會改善。
+- 房價只是回想例子。共線性可能讓個別係數不穩，即使對相似資料的預測看起來穩定；係數也不是因果效應。
