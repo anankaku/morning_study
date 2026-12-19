@@ -1,8 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-12-18（America/New_York）
+日期：2026-12-19（America/New_York）
 
-- Nicholas Metropolis、Arianna W. Rosenbluth、Marshall N. Rosenbluth、Augusta H. Teller、Edward Teller，**Equation of State Calculations by Fast Computing Machines**（1953），*The Journal of Chemical Physics* 21, 1087–1092。[期刊原文](https://doi.org/10.1063/1.1699114)；[公開全文](https://materias.df.uba.ar/compua2017c1/files/2012/07/Metropolis.pdf)。
+- Charles H. Bennett，**Efficient estimation of free energy differences from Monte Carlo data**（1976），*Journal of Computational Physics* 22，245–268。[期刊原文](https://www.sciencedirect.com/science/article/pii/0021999176900784)；[DOI](https://doi.org/10.1016/0021-9991(76)90078-4)。
 
 ## 核實範圍與限制
-- 第 II 節：以對稱位移提出新構型；能量不升即接受，能量上升則按波茲曼因子接受。若拒絕，原構型仍作為這一步的樣本計入平均。
-- 第 III–IV 節與圖 4：案例是二維硬圓盤；不重疊的試移能量不變，重疊則拒絕。作者用取樣到的構型估算壓力與狀態方程。這是平衡取樣，步數不等於真實經過時間，不能由此直接得到速率。
+- 論文比較基於兩個正則系綜的接受比估計與只取樣一個系綜的擾動估計，將效率定義為估計方差與計算時間乘積的倒數。重疊和獨立樣本的成本均會影響效率。
+- 分段估計是面對低重疊的實務延伸，不表示任意加入中間狀態就能保證收斂；相鄰狀態仍須有足夠重疊和有效樣本。這裡估的是平衡自由能差，不是反應速率。
