@@ -1,8 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-12-19（America/New_York）
+日期：2026-12-20（America/New_York）
 
-- Charles H. Bennett，**Efficient estimation of free energy differences from Monte Carlo data**（1976），*Journal of Computational Physics* 22，245–268。[期刊原文](https://www.sciencedirect.com/science/article/pii/0021999176900784)；[DOI](https://doi.org/10.1016/0021-9991(76)90078-4)。
+- Loup Verlet，**Computer “Experiments” on Classical Fluids. I. Thermodynamical Properties of Lennard-Jones Molecules**（1967），*Physical Review* 159，98–103。[期刊原文](https://doi.org/10.1103/PhysRev.159.98)；[原文 PDF](https://link.aps.org/pdf/10.1103/PhysRev.159.98)，見第 99 頁式 (4) 及其後的步長比較。
 
 ## 核實範圍與限制
-- 論文比較基於兩個正則系綜的接受比估計與只取樣一個系綜的擾動估計，將效率定義為估計方差與計算時間乘積的倒數。重疊和獨立樣本的成本均會影響效率。
-- 分段估計是面對低重疊的實務延伸，不表示任意加入中間狀態就能保證收斂；相鄰狀態仍須有足夠重疊和有效樣本。這裡估的是平衡自由能差，不是反應速率。
+- 原文以兩個連續時刻的位置和當下受力推進；一般寫法中，受力除以質量得到加速度，再乘以步長平方。
+- 在文中的一組縮減溫度與密度，從同一初始條件比較兩個步長（0.032 與 0.016），於相同終點比較的熱力學量約差萬分之一。這是該算例的數值敏感度檢查，不是估計真實系統的誤差，也不保證長時間軌跡或其他可觀測量收斂。
