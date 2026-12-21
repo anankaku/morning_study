@@ -1,8 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-12-20（America/New_York）
+日期：2026-12-21（America/New_York）
 
-- Loup Verlet，**Computer “Experiments” on Classical Fluids. I. Thermodynamical Properties of Lennard-Jones Molecules**（1967），*Physical Review* 159，98–103。[期刊原文](https://doi.org/10.1103/PhysRev.159.98)；[原文 PDF](https://link.aps.org/pdf/10.1103/PhysRev.159.98)，見第 99 頁式 (4) 及其後的步長比較。
+- Christopher Jarzynski，**Nonequilibrium Equality for Free Energy Differences**（1997），*Physical Review Letters* 78，2690–2693。[期刊原文](https://doi.org/10.1103/PhysRevLett.78.2690)；[原文預印本](https://arxiv.org/abs/cond-mat/9610209)。
 
 ## 核實範圍與限制
-- 原文以兩個連續時刻的位置和當下受力推進；一般寫法中，受力除以質量得到加速度，再乘以步長平方。
-- 在文中的一組縮減溫度與密度，從同一初始條件比較兩個步長（0.032 與 0.016），於相同終點比較的熱力學量約差萬分之一。這是該算例的數值敏感度檢查，不是估計真實系統的誤差，也不保證長時間軌跡或其他可觀測量收斂。
+- 等式兩端分別是指數化做功的系綜平均，以及由兩組控制參數定義的平衡自由能差所對應的指數；不是把功直接算術平均。每次從同一初始平衡分布重新取樣，不是每條軌跡都從同一微觀構型出發。
+- 低功軌跡的指數權重較大；有限樣本若漏掉它們，估計可能不可靠。等式不保證少數快速切換就能準確估計自由能，也不提供反應速率。
