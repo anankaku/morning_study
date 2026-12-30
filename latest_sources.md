@@ -1,8 +1,8 @@
 # 晨間讀書快訊來源
-日期：2026-12-29（America/New_York）
+日期：2026-12-30（America/New_York）
 
-- W. K. Hastings，**Monte Carlo sampling methods using Markov chains and their applications**（1970），*Biometrika* 57，97–109。[期刊原文](https://doi.org/10.1093/biomet/57.1.97)；[公開原文](https://www.probability.ca/hastings/hastings.pdf)，第 2.2 節，99–100 頁。
+- Ulli Wolff，**Collective Monte Carlo Updating for Spin Systems**（1989），*Physical Review Letters* 62，361–364。[期刊原文](https://doi.org/10.1103/PhysRevLett.62.361)；[原論文 PDF](https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/ClusterSampling/WolffCluster_PhysRevLett_1989.pdf)。
 
 ## 核實範圍與限制
-- 在常用的 Metropolis–Hastings 接受規則中，不對稱提議必須考慮目標機率比乘以反向與正向提議機率之比，接受率不超過一。
-- 細緻平衡提供目標分布的平穩性；任意馬可夫鏈的收斂還需要適當的可達性、非週期性等條件。連續樣本可能具相關性，不能自動視為獨立樣本。
+- 演算法在式 5 和步驟 (a)–(d) 中指定依相互作用的機率建構單一自旋群集，再集體更新；不是任意挑一群自旋翻轉。式 6 討論細緻平衡。
+- 表 I 的二維臨界 Ising 模型，線性尺寸 L = 32、64、128，磁化率估計的有效自相關時間為 1.4、1.9、1.8，以相當於掃描所有格點的更新量衡量。這是有限尺寸與特定觀測量的結果，不代表所有模型皆能消除臨界慢化，也不是實際物理時間。
