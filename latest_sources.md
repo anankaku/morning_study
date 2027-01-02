@@ -1,10 +1,9 @@
 # 晨間讀書快訊來源
-日期：2027-01-01（America/New_York）
+日期：2027-01-02（America/New_York）
 
-## 回顧：一次長模擬，還是多次短模擬？
-Bernhard Knapp、Luis Ospina、Charlotte M. Deane，**Avoiding False Positive Conclusions in Molecular Simulation: The Importance of Replicas**（2018），*Journal of Chemical Theory and Computation* 14，6127–6138。[期刊原文](https://doi.org/10.1021/acs.jctc.8b00391)｜[PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/30354113/)
+## 模擬步數能代表停留時間嗎？
+Winfried Ripken 等人，**Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space**（2026）。[預印本摘要](https://arxiv.org/abs/2612.45361v1)｜[原文與圖 3c](https://arxiv.org/html/2612.45361v1)。本文依據 2026 年 12 月 28 日提交的 arXiv 第一版，尚不作為同儕審查結論。
 
-## 核對依據與限制
-- 圖 3D 與對應正文：研究團隊針對一條含 10 個胺基酸的短肽，從 100 次重複模擬中隨機抽組，比較兩組對平均氫鍵數的估計。每組的模擬總時間都固定為 2,000 奈秒。
-- 每組取 1 條 2,000 奈秒的軌跡時，組間平均差距為 0.32 個氫鍵；改取 5 條各 400 奈秒時為 0.27；取 20 條各 100 奈秒時為 0.20。這是不同重複模擬的比較，不是把同一條長軌跡切成 20 段。
-- 差距縮小指的是再現性提高，不代表氫鍵數減少，也不直接衡量與實驗值的偏差。短軌跡可能都沒取樣到慢速變化，因而看似一致。選擇重複次數與單次長度時，仍要看關心的物理過程。
+- **觀察轉換**：第 II.2 節、圖 3c 及補充資料 S3.1。作者用學習得到的哈密頓流映射模擬乙醯胺酚（paracetamol）。在構形能谷內通常以 25 飛秒前進，離開能谷後改用 0.5 飛秒，細看轉換路徑。
+- **對照兩個分母**：在 500 K、三條各 3 奈秒的軌跡中，細步長涵蓋約 30% 的模擬時間，卻占約 95% 的模型求值次數。後者不是實際運算耗時，也不是分子停留在該區域的機率。
+- **估算自由能**：作者只使用固定間隔 25 飛秒的狀態來統計分布。若把每次更新都算一票，步長較小的區域就會被過度計入。等時間隔不保證樣本彼此獨立，也不消除模型誤差；部分轉換的開頭或結尾仍落在大步長內。
